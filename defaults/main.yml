@@ -47,3 +47,4 @@ extra_packages:
 - lazygit
 - yq
 - nvim
+- less
