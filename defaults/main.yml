@@ -48,3 +48,5 @@ extra_packages:
 - yq
 - nvim
 - less
+- dysk
+- frogmouth
