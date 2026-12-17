@@ -121,21 +121,21 @@
 
 ###############################################################################
 # NeoVim / LazyVim
-- name: Install neovim
-  unarchive:
-    src: "{{neovim_url}}"
-    dest: /opt/
-    remote_src: yes
-    validate_certs: no
-    owner: root
-    group: root
-    mode: 0755
-    creates: /opt/nvim-linux-x86_64
-
-- name: Remove nvim dir if previously installed
-  file:
-    path: "/home/{{admin_user}}/.config/nvim"
-    state: absent
+#- name: Install neovim
+#  unarchive:
+#    src: "{{neovim_url}}"
+#    dest: /opt/
+#    remote_src: yes
+#    validate_certs: no
+#    owner: root
+#    group: root
+#    mode: 0755
+#    creates: /opt/nvim-linux-x86_64
+#
+#- name: Remove nvim dir if previously installed
+#  file:
+#    path: "/home/{{admin_user}}/.config/nvim"
+#    state: absent
     
 - name: Install lazyvim
   ansible.builtin.git:

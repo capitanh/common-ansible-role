@@ -25,10 +25,8 @@ extra_packages:
 - htop
 - wget
 - tmux
-- vim
 - unzip
 - lnav
-- pydf
 - httpie
 - bat
 - micro
@@ -44,7 +42,6 @@ extra_packages:
 - ripgrep
 - gcc
 - procs
-- gdu
 - fzf
 - eza
 - lazygit
