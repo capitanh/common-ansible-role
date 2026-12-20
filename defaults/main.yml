@@ -30,7 +30,6 @@ extra_packages:
 - httpie
 - bat
 - micro
-- shellcheck
 - yadm
 - jq
 - python-pip
