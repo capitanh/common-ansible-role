@@ -40,7 +40,7 @@ extra_packages:
 - zoxide
 - ripgrep
 - gcc
-- procs
+- pik
 - fzf
 - eza
 - lazygit

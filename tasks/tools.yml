@@ -25,6 +25,7 @@
     - lnav
     - eza
     - lazygit
+    - pik
 
 - name: Copy micro editor settings
   copy:
@@ -70,6 +71,14 @@
   copy:
     src: eza-theme.yml
     dest: "/home/{{admin_user}}/.config/eza/theme.yml"
+    owner: "{{admin_user}}"
+    group: "{{admin_user}}"
+    mode: 0644    
+
+- name: Copy pik config
+  copy:
+    src: pik-config.toml
+    dest: "/home/{{admin_user}}/.config/pik/config.toml"
     owner: "{{admin_user}}"
     group: "{{admin_user}}"
     mode: 0644    
